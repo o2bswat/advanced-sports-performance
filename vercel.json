@@ -1,4 +1,3 @@
-
 {
   "redirects": [
     {
@@ -19,11 +18,6 @@
     {
       "source": "/about-asp",
       "destination": "/about",
-      "permanent": true
-    },
-    {
-      "source": "/sitemap.xml",
-      "destination": "/site-map.xml",
       "permanent": true
     }
   ]
